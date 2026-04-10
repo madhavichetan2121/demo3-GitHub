@@ -1,0 +1,5 @@
+# Assign owners to files
+@madhavichetan2121
+README.md        @docs-team
+/frontend/       @frontend-team
+/backend/api.js  @backend-lead
